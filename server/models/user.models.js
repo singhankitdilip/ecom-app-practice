@@ -19,6 +19,7 @@ const CreateUser = new Schema({
         type:Boolean,
         default:false
     }
+    
 }, { timestamps: true });
 
 export default  mongoose.model("User",CreateUser)

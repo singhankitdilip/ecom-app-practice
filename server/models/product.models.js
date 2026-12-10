@@ -11,4 +11,4 @@ const CreateOrder = new Schema( {
     
   }, { timestamps: true });
 
-export default  mongoose.model("User",CreateOrder)
+export default  mongoose.model("Order",CreateOrder)
